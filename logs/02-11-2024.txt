@@ -1,0 +1,8 @@
+::1(admin)--query--tables(delete from table_user_online where time < 1730511769) (08:52:49 02/11/2024)
+::1(admin)--query--tables(delete from table_user_online where time < 1730511770) (08:52:50 02/11/2024)
+::1(admin)--query--tables(delete from table_user_online where time < 1730511770) (08:52:50 02/11/2024)
+::1(admin)--query--tables(delete from table_user_online where time < 1730511770) (08:52:50 02/11/2024)
+::1(admin)--query--tables(delete from table_user_online where time < 1730511771) (08:52:51 02/11/2024)
+::1(admin)--query--tables(delete from table_user_online where time < 1730511771) (08:52:51 02/11/2024)
+::1(admin)--query--tables(delete from table_user_online where time < 1730511771) (08:52:51 02/11/2024)
+::1(admin)--query--tables(delete from table_user_online where time < 1730511771) (08:52:51 02/11/2024)
